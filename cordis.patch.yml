@@ -1,0 +1,4 @@
+# dsh-yzmusic-dock bundle patch —— 注册音乐入口按钮。
+- insert:
+    - id: music-dock
+      name: dsh-yzmusic-dock

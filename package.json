@@ -1,0 +1,33 @@
+{
+  "name": "dsh-yzmusic-dock",
+  "version": "0.1.0",
+  "description": "蓝色音符按钮：输入框表情按钮右边，点开是音乐播放器；支持导入本地 mp3、搜索/排序歌单与两步删除确认。",
+  "dshPlugin": {
+    "type": "bundle",
+    "bundle": "./cordis.patch.yml"
+  },
+  "type": "module",
+  "main": "./lib/host.js",
+  "exports": {
+    ".": "./lib/host.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    },
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "files": [
+    "lib/",
+    "assets/",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ]
+}
