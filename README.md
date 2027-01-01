@@ -24,21 +24,6 @@ DeepSeek Harness 音乐插件：输入框表情按钮右边多一个蓝色音符
 
 `package.json` 里的 `dsh` 字段负责声明客户端 bundle 与宿主的 `cordis.patch.yml`。
 
-## 上传自己的 GitHub
-
-在插件目录里执行（把 `<你的用户名>` 换成你的 GitHub 账号）：
-
-```bash
-cd ~/.dsh/profiles/web/dsh-yzmusic-dock
-git init -b main
-git add .
-git commit -m "feat: dsh-yzmusic-dock 音乐插件"
-git remote add origin https://github.com/<你的用户名>/dsh-yzmusic-dock.git
-git push -u origin main
-```
-
-先去 GitHub 网页右上角 + → New repository，仓库名填 `dsh-yzmusic-dock`，**不要**勾选 Initialize with README，创建后复制上面的 `git remote add` 地址。推送时会要求你输入 GitHub 用户名和 Personal Access Token（密码栏）。
-
 ## 许可
 
 MIT
