@@ -1,6 +1,17 @@
 # dsh-yzmusic-dock 椰梓音乐
 
 DeepSeek Harness 的非官方本地音乐播放器插件。输入框表情按钮右边多一个蓝色音符按钮，点开是悬浮音乐播放器。
+# dsh-yzmusic-dock 椰梓音乐
+
+![椰梓音乐封面](cover.jpg)
+
+DeepSeek Harness 的非官方本地音乐播放器插件。输入框表情按钮右边多一个蓝色音符按钮，点开是悬浮音乐播放器。
+
+## 界面预览
+
+![歌单与导入页](playlist.jpg)
+
+![悬浮唱片播放页](vinyl.jpg)
 
 ## 功能
 
